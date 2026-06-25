@@ -19,20 +19,34 @@ I build clean, scalable web applications end to end — from architecture and AP
 
 ## 🧰 Tech Stack
 
-### Core
-[![JavaScript](https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg "JavaScript")](https://developer.mozilla.org/en-US/docs/Web/JavaScript) [![TypeScript](https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/typescript-colored.svg "TypeScript")](https://www.typescriptlang.org/)
+**Core**  
+<img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" height="40" alt="JavaScript" />&nbsp;
+<img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/typescript-colored.svg" height="40" alt="TypeScript" />
 
-### Frontend
-[![HTML5](https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg "HTML5")](https://developer.mozilla.org/en-US/docs/Glossary/HTML5) [![CSS3](https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg "CSS3")](https://developer.mozilla.org/en-US/docs/Web/CSS) [![Sass](https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/sass-colored.svg "Sass")](https://sass-lang.com/) [![React](https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg "React")](https://reactjs.org/) [![NextJs](https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nextjs-colored.svg "NextJs")](https://nextjs.org/) [![Redux](https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/redux-colored.svg "Redux")](https://redux.js.org/) [![Material UI](https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/materialui-colored.svg "Material UI")](https://mui.com/)
+**Frontend**  
+<img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" height="40" alt="HTML5" />&nbsp;
+<img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" height="40" alt="CSS3" />&nbsp;
+<img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/sass-colored.svg" height="40" alt="Sass" />&nbsp;
+<img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" height="40" alt="React" />&nbsp;
+<img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nextjs-colored.svg" height="40" alt="Next.js" />&nbsp;
+<img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/redux-colored.svg" height="40" alt="Redux" />&nbsp;
+<img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/materialui-colored.svg" height="40" alt="Material UI" />
 
-### Backend
-[![NodeJS](https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg "NodeJS")](https://nodejs.org/) [![Express](https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/express-colored.svg "Express")](https://expressjs.com/) [![NestJS](https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nestjs-colored.svg "NestJS")](https://docs.nestjs.com/)
+**Backend**  
+<img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg" height="40" alt="Node.js" />&nbsp;
+<img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/express-colored.svg" height="40" alt="Express" />&nbsp;
+<img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nestjs-colored.svg" height="40" alt="NestJS" />
 
-### Databases
-[![PostgreSQL](https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/postgresql-colored.svg "PostgreSQL")](https://www.postgresql.org/) [![MongoDB](https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mongodb-colored.svg "MongoDB")](https://www.mongodb.com/) [![Prisma](https://cdn.simpleicons.org/prisma/2D3748 "Prisma")](https://www.prisma.io/)
+**Databases**  
+<img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/postgresql-colored.svg" height="40" alt="PostgreSQL" />&nbsp;
+<img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mongodb-colored.svg" height="40" alt="MongoDB" />&nbsp;
+<img src="https://cdn.simpleicons.org/prisma/2D3748" height="40" alt="Prisma" />
 
-### Tools
-[![Git](https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg "Git")](https://git-scm.com/) [![Docker](https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/docker-colored.svg "Docker")](https://www.docker.com/) [![Swagger](https://cdn.simpleicons.org/swagger/85EA2D "Swagger")](https://swagger.io/) [![Figma](https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/figma-colored.svg "Figma")](https://www.figma.com/)
+**Tools**  
+<img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" height="40" alt="Git" />&nbsp;
+<img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/docker-colored.svg" height="40" alt="Docker" />&nbsp;
+<img src="https://cdn.simpleicons.org/swagger/85EA2D" height="40" alt="Swagger" />&nbsp;
+<img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/figma-colored.svg" height="40" alt="Figma" />
 
 ---
 
