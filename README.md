@@ -30,7 +30,9 @@ I build clean, scalable web applications end to end — from architecture and AP
 <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" height="40" alt="React" />&nbsp;
 <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nextjs-colored.svg" height="40" alt="Next.js" />&nbsp;
 <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/redux-colored.svg" height="40" alt="Redux" />&nbsp;
-<img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/materialui-colored.svg" height="40" alt="Material UI" />
+<img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/materialui-colored.svg" height="40" alt="Material UI" />&nbsp;
+<img src="https://cdn.simpleicons.org/antdesign/0170FE" height="40" alt="Ant Design" />&nbsp;
+<img src="https://cdn.simpleicons.org/radixui/161618" height="40" alt="Radix UI" />
 
 **Backend**  
 <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg" height="40" alt="Node.js" />&nbsp;
@@ -46,7 +48,8 @@ I build clean, scalable web applications end to end — from architecture and AP
 <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" height="40" alt="Git" />&nbsp;
 <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/docker-colored.svg" height="40" alt="Docker" />&nbsp;
 <img src="https://cdn.simpleicons.org/swagger/85EA2D" height="40" alt="Swagger" />&nbsp;
-<img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/figma-colored.svg" height="40" alt="Figma" />
+<img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/figma-colored.svg" height="40" alt="Figma" />&nbsp;
+<img src="https://cdn.simpleicons.org/anthropic/D97757" height="40" alt="Claude Code" />
 
 ---
 
